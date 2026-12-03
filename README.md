@@ -1,4 +1,11 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
+
+Name: MUKHILARASU K
+
+Reg no: 212225040264
+
+DATE: 03.12.2026
+
 # Algorithm or Steps Involved:
 <ol>
   <li>Define the initial state</li>
